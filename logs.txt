@@ -1,0 +1,6 @@
+2025-12-19 10:21:20.406496 - Sistema iniciado
+2025-12-19 10:21:20.408509 - Estudiante agregado
+2025-12-19 11:02:37.707739 - Sistema iniciado
+2025-12-19 11:02:37.707739 - Estudiante agregado
+2026-02-14 11:06:27.092522 - Sistema iniciado
+2026-02-14 11:06:27.092522 - Estudiante agregado
